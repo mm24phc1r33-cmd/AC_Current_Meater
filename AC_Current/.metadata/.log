@@ -1,0 +1,32 @@
+!SESSION 2026-06-25 17:09:04.889 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  C:\Users\LENOVO\Downloads\AC_Current\AC_Current\.cproject
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\Users\LENOVO\Downloads\AC_Current\AC_Current\.cproject
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-06-25 17:09:45.217
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-06-25 17:09:45.219
+!MESSAGE Log4j2 initialized with config file C:\Users\LENOVO\Downloads\AC_Current\AC_Current\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-06-25 17:09:50.205
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-07-01 13:03:29.722 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  C:\Users\LENOVO\Downloads\AC_Current\AC_Current\.cproject
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\Users\LENOVO\Downloads\AC_Current\AC_Current\.cproject
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-07-01 13:03:57.433
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-07-01 13:03:57.433
+!MESSAGE Log4j2 initialized with config file C:\Users\LENOVO\Downloads\AC_Current\AC_Current\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-07-01 13:04:00.664
+!MESSAGE Started RMI Server, listening on port 41337

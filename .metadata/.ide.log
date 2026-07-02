@@ -1,0 +1,53 @@
+2026-07-02 11:46:53,848 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-07-02 11:46:56,412 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 2908mS.
+2026-07-02 11:46:56,413 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-07-02 11:46:56,414 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-07-02 11:46:56,990 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2026-07-02 11:46:56,994 [INFO] ApiDb:448 - Save user favorites file C:\Users\LENOVO/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2026-07-02 11:46:56,994 [INFO] ApiDb:452 - User favorites MCUs=[]
+2026-07-02 12:01:26,767 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-07-02 12:18:44,530 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-07-02 12:18:44,589 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-07-02 12:36:25,892 [INFO] Gpio:278 - dependency for GPIO [SPI1, SYS, USART1]
+2026-07-02 12:40:22,493 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 765249768 Bytes (1073741824)
+2026-07-02 12:40:26,944 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 714280856 Bytes (1073741824)
+2026-07-02 12:40:28,936 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 785963304 Bytes (1073741824)
+2026-07-02 12:40:29,262 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SPI
+2026-07-02 12:40:29,262 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2026-07-02 12:40:29,263 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2026-07-02 12:40:29,263 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2026-07-02 12:40:29,263 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2026-07-02 12:40:29,263 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2026-07-02 12:40:29,264 [INFO] CodeGenerator:892 - code generatio: config db path: D:\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2026-07-02 12:40:29,340 [INFO] CodeEngine:265 - oldGeneratedFile, D:\monikastm32\MXTmpFiles\license.tmp_save
+2026-07-02 12:40:29,504 [INFO] CodeEngine:289 - Generated code: D:\monikastm32\MXTmpFiles\license.tmp
+2026-07-02 12:40:29,563 [INFO] CodeEngine:265 - oldGeneratedFile, D:\monikastm32\MXTmpFiles\gpio.tmp_save
+2026-07-02 12:40:29,633 [INFO] CodeEngine:289 - Generated code: D:\monikastm32\MXTmpFiles\gpio.tmp
+2026-07-02 12:40:29,762 [INFO] CodeEngine:265 - oldGeneratedFile, D:\monikastm32\Core\Src\stm32g0xx_it.c_save
+2026-07-02 12:40:29,918 [INFO] CodeEngine:289 - Generated code: D:\monikastm32\Core\Src\stm32g0xx_it.c
+2026-07-02 12:40:29,922 [INFO] CodeEngine:265 - oldGeneratedFile, D:\monikastm32\Core\Inc\stm32g0xx_it.h_save
+2026-07-02 12:40:29,975 [INFO] CodeEngine:289 - Generated code: D:\monikastm32\Core\Inc\stm32g0xx_it.h
+2026-07-02 12:40:29,984 [INFO] CodeEngine:265 - oldGeneratedFile, D:\monikastm32\Core\Src\stm32g0xx_hal_msp.c_save
+2026-07-02 12:40:30,069 [INFO] CodeEngine:289 - Generated code: D:\monikastm32\Core\Src\stm32g0xx_hal_msp.c
+2026-07-02 12:40:30,072 [INFO] CodeEngine:265 - oldGeneratedFile, D:\monikastm32\MXTmpFiles\system.tmp_save
+2026-07-02 12:40:30,113 [INFO] CodeEngine:289 - Generated code: D:\monikastm32\MXTmpFiles\system.tmp
+2026-07-02 12:40:30,120 [INFO] CodeEngine:321 - oldGeneratedFile, D:\monikastm32\Core\Inc\stm32g0xx_hal_conf.h_save
+2026-07-02 12:40:30,166 [INFO] CodeEngine:345 - Generated code: D:\monikastm32\Core\Inc\stm32g0xx_hal_conf.h
+2026-07-02 12:40:30,182 [INFO] ApiDbMcu:532 - Load IP Config File for SPI1
+2026-07-02 12:40:30,193 [INFO] ApiDbMcu:532 - Load IP Config File for USART1
+2026-07-02 12:40:30,199 [INFO] CodeEngine:265 - oldGeneratedFile, D:\monikastm32\Core\Inc\main.h_save
+2026-07-02 12:40:30,276 [INFO] CodeEngine:289 - Generated code: D:\monikastm32\Core\Inc\main.h
+2026-07-02 12:40:30,280 [INFO] CodeEngine:265 - oldGeneratedFile, D:\monikastm32\Core\Src\main.c_save
+2026-07-02 12:40:30,354 [INFO] CodeEngine:289 - Generated code: D:\monikastm32\Core\Src\main.c
+2026-07-02 12:40:30,552 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 97mS.
+2026-07-02 12:40:30,555 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2026-07-02 12:40:30,606 [INFO] ConfigFileManager:1595 - The Die is : DIE466
+2026-07-02 12:40:31,396 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 841mS.
+2026-07-02 12:40:31,397 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-07-02 12:40:31,398 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-07-02 13:43:29,704 [INFO] WebApp:194 - Connection lost
+2026-07-02 13:43:30,418 [INFO] WebApp:191 - Connection restablished
+2026-07-02 14:23:24,497 [INFO] WebApp:194 - Connection lost
+2026-07-02 14:23:24,743 [INFO] WebApp:191 - Connection restablished
+2026-07-02 14:23:26,538 [INFO] WebApp:194 - Connection lost
+2026-07-02 14:23:26,761 [INFO] WebApp:191 - Connection restablished
